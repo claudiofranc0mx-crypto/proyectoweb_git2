@@ -8,6 +8,19 @@ li{
     background-color: rgb(82, 236, 82);
 }
 
-th,td{
+table{
     border: 3px solid green;
+}
+
+th{
+    color: white;
+    border: 3px solid green;
+    background-color: rgb(2, 94, 2);
+    font-size: 30px;
+}
+
+td{
+    font-size: 20px;
+    border: 3px solid green;
+    background-color: rgb(140, 241, 140);
 }
